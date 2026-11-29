@@ -53,6 +53,8 @@ In the **Floating Agent Button** property pane:
 
 ![Floating Agent Button property pane configuration](docs/images/05-property-pane-configuration.png)
 
+![Custom logo upload and offset controls](docs/images/05b-property-pane-logo-and-offsets.png)
+
 ### Step 5: Use It!
 - On the published page, the floating button sits cleanly in the bottom-right corner above SharePoint's default Copilot icon.
 - Click it to launch your Copilot Studio agent in SharePoint's native side pane — the floating button automatically hides while the pane is open and returns when you close it.
