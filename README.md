@@ -9,7 +9,7 @@ A lightweight **SharePoint Framework (SPFx)** web part that adds a customizable 
 - **Native SharePoint side pane** — opens your Copilot Studio agent in SharePoint's built-in sidecar panel.
 - **Auto-hides when the side pane is open** — fades out cleanly so it never covers the agent's message input box, and reappears as soon as the pane is closed.
 - **Zero-hardcoding configuration** — automatically discovers `.agent` files on the current site (`Shared Documents/Copilot Studio Agents` and `SiteAssets/Copilots`), or accepts any `.agent` sharing link / URL / path.
-- **Customizable look & placement** — pill or circular button, custom label, custom accent color (or inherit site theme), bottom-right or bottom-left placement, and adjustable offsets (defaults to `84px` bottom offset so it sits cleanly above SharePoint's built-in Copilot button).
+- **Customizable look, logo & placement** — upload your own custom logo (PNG, JPG, WebP, GIF, or SVG) or use the default icon, choose pill or circular style, custom label, accent color (or inherit site theme), bottom-right or bottom-left placement, and adjustable offsets (defaults to `84px` bottom offset so it sits cleanly above SharePoint's built-in Copilot button).
 - **Self-contained package** — `floating-agent-button.sppkg` bundles all client-side assets with `skipFeatureDeployment: true` for one-click tenant-wide deployment.
 
 ---
@@ -48,7 +48,7 @@ A lightweight **SharePoint Framework (SPFx)** web part that adds a customizable 
 ### Step 4: Pick Your Agent & Style the Button
 In the **Floating Agent Button** property pane:
 1. Select your agent from **Pick an agent from this site** (or paste a `.agent` sharing link / URL / path).
-2. Customize **Button label**, **Button style** (`Pill` or `Circle`), **Screen position**, **Accent color**, and **Bottom / Side offsets** (`84px` bottom offset clears SharePoint's default Copilot icon).
+2. Customize **Button label**, **Button style** (`Pill` or `Circle`), **Screen position**, **Accent color**, **Custom logo (optional)** (upload a PNG, JPG, WebP, GIF, or SVG), and **Bottom / Side offsets** (`84px` bottom offset clears SharePoint's default Copilot icon).
 3. Click **Publish changes** (or **Republish**).
 
 ![Floating Agent Button property pane configuration](docs/images/05-property-pane-configuration.png)
